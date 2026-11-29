@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Job Application Tracker</h1>
+    <p id="stats" class="muted"></p>
+
+    <form id="add-form">
+      <input name="company" placeholder="Company" required>
+      <input name="role" placeholder="Role" required>
+      <select name="status"></select>
+      <input name="applied_on" type="date">
+      <input name="notes" placeholder="Notes (optional)">
+      <button type="submit">Add</button>
+    </form>
+
+    <label>Filter:
+      <select id="filter"><option value="">All</option></select>
+    </label>
+
+    <table>
+      <thead>
+        <tr><th>Company</th><th>Role</th><th>Status</th><th>Applied</th><th>Notes</th><th></th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="empty" class="muted" hidden>No applications yet.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
